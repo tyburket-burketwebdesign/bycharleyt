@@ -3,696 +3,158 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Charley Thompson — TikTok creator for womenswear brands</title>
-<meta name="description" content="Shoppable TikTok try-on content for womenswear brands. 13.5K followers, 19.2M views across recent try-ons. Gifted collabs with commission, intro rates, and monthly partnerships.">
+<title>Charley Thompson — TikTok creator, womenswear try-ons</title>
+<meta name="description" content="I'm Charley. I make try-on videos for womenswear brands. 19.2M views across my recent try-ons, with an audience of women 18 to 30 who actually shop.">
 <link rel="canonical" href="https://bycharleyt.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Charley Thompson — TikTok creator for womenswear brands">
-<meta property="og:description" content="Try-on content that women 18 to 30 actually shop from. 19.2M views across recent try-ons.">
+<meta property="og:title" content="Charley Thompson — TikTok creator, womenswear try-ons">
+<meta property="og:description" content="Try-on videos for womenswear brands. 19.2M views across recent try-ons.">
 <meta property="og:url" content="https://bycharleyt.com/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F9F2EC">
+<meta name="theme-color" content="#FDFAF7">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%239E5A52'/><text y='71' x='50' text-anchor='middle' font-size='62' font-family='Georgia,serif' fill='%23FDFAF7'>C</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
-<style>
-/* =========================================================
-   TOKENS
-   ========================================================= */
-:root{
-  --porcelain:#FDFAF7;
-  --cream:#F9F2EC;
-  --blush:#F4E3DC;
-  --blush-2:#EBD3CA;
-  --rose:#C98B82;
-  --rose-ink:#9E5A52;
-  --cocoa:#3A2622;
-  --cocoa-2:#251714;
-  --cocoa-3:#4E3630;
-  --gold:#C9A227;
-  --on-dark:#FBEFE9;
-  --on-dark-muted:#C4A69D;
-  --ink-muted:#7C615A;
-  --line:rgba(58,38,34,.11);
-  --line-2:rgba(58,38,34,.2);
-  --line-dark:rgba(251,239,233,.15);
-
-  --display:"Fraunces",Georgia,"Times New Roman",serif;
-  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-
-  --pad:clamp(20px,5vw,80px);
-  --maxw:1280px;
-  --r-sm:12px;
-  --r:20px;
-  --r-lg:30px;
-  --ease:cubic-bezier(.22,.68,.26,1);
-  --shadow:0 30px 70px -40px rgba(58,38,34,.55);
-  --shadow-lg:0 48px 100px -44px rgba(58,38,34,.6);
-}
-
-/* =========================================================
-   BASE
-   ========================================================= */
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{
-  margin:0;background:var(--cream);color:var(--cocoa);
-  font-family:var(--body);font-size:17px;line-height:1.62;
-  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
-  overflow-x:hidden;
-}
-img{display:block;max-width:100%}
-a{color:inherit}
-button{font:inherit}
-:focus-visible{outline:2px solid var(--rose-ink);outline-offset:3px;border-radius:6px}
-::selection{background:var(--blush-2);color:var(--cocoa)}
-
-.wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
-.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-
-/* paper grain, very light */
-.grain{
-  position:fixed;inset:0;z-index:999;pointer-events:none;opacity:.5;mix-blend-mode:multiply;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.055'/%3E%3C/svg%3E");
-}
-
-/* scroll progress */
-.progress{position:fixed;top:0;left:0;height:2px;width:100%;z-index:120;background:transparent;pointer-events:none}
-.progress__bar{height:100%;width:0;background:linear-gradient(90deg,var(--rose),var(--rose-ink));transition:width .12s linear}
-
-/* =========================================================
-   TYPE
-   ========================================================= */
-h1,h2,h3,h4{font-family:var(--display);font-weight:500;margin:0;letter-spacing:-.018em}
-h1{font-size:clamp(44px,6.6vw,88px);line-height:1.01;font-variation-settings:"opsz" 144,"SOFT" 60}
-h2{font-size:clamp(32px,4.3vw,56px);line-height:1.07;font-variation-settings:"opsz" 110,"SOFT" 60}
-h3{font-size:21px;line-height:1.26;font-variation-settings:"opsz" 24,"SOFT" 90}
-.swash{font-style:italic;font-variation-settings:"opsz" 144,"SOFT" 100,"WONK" 1}
-
-.eyebrow{
-  display:flex;align-items:center;gap:12px;margin:0 0 24px;
-  font-size:11.5px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;
-}
-.eyebrow i{font-style:normal;opacity:.5;font-variant-numeric:tabular-nums}
-.eyebrow::after{content:"";flex:1;max-width:72px;height:1px;background:currentColor;opacity:.3}
-.eyebrow--light{color:var(--rose-ink)}
-.eyebrow--dark{color:var(--rose)}
-.eyebrow--center{justify-content:center}
-.eyebrow--center::after{display:none}
-
-.lede{font-size:clamp(16px,1.55vw,18.5px);color:var(--ink-muted);max-width:56ch}
-.lede strong{color:var(--cocoa);font-weight:600}
-
-/* =========================================================
-   BUTTONS
-   ========================================================= */
-.btn{
-  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;
-  font-size:12.5px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;
-  padding:17px 30px;border-radius:999px;text-decoration:none;border:1px solid transparent;cursor:pointer;
-  transition:transform .25s var(--ease),background .25s,color .25s,border-color .25s,box-shadow .25s;
-}
-.btn--fill{background:var(--rose-ink);color:var(--porcelain);box-shadow:0 14px 30px -16px rgba(158,90,82,.95)}
-.btn--ghost{border-color:rgba(158,90,82,.38);color:var(--rose-ink);background:rgba(255,255,255,.4)}
-.btn--cream{background:var(--porcelain);color:var(--rose-ink)}
-.btn--block{width:100%}
-.btn[disabled]{opacity:.55;cursor:progress}
-
-/* =========================================================
-   NAV
-   ========================================================= */
-.nav{
-  position:sticky;top:0;z-index:100;
-  transition:background .3s,border-color .3s,box-shadow .3s;
-  border-bottom:1px solid transparent;
-}
-.nav.is-stuck{
-  background:rgba(249,242,236,.9);backdrop-filter:saturate(160%) blur(14px);
-  border-bottom-color:var(--line);box-shadow:0 10px 30px -26px rgba(58,38,34,.6);
-}
-.nav__inner{display:flex;align-items:center;gap:30px;height:72px}
-.nav__mark{
-  font-family:var(--display);font-size:20px;text-decoration:none;margin-right:auto;white-space:nowrap;
-  font-variation-settings:"opsz" 40,"SOFT" 90;letter-spacing:-.01em;
-}
-.nav__mark em{font-style:italic;color:var(--rose-ink);font-variation-settings:"opsz" 40,"SOFT" 100,"WONK" 1}
-.nav__links{display:flex;gap:30px}
-.nav__links a{
-  position:relative;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--ink-muted);text-decoration:none;padding:4px 0;transition:color .22s;
-}
-.nav__links a::after{
-  content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--rose-ink);
-  transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease);
-}
-.nav__cta{
-  font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
-  background:var(--rose-ink);color:var(--porcelain);text-decoration:none;
-  padding:12px 22px;border-radius:999px;white-space:nowrap;
-  transition:transform .22s var(--ease),background .22s;
-}
-.nav__burger{
-  display:none;width:42px;height:42px;border:1px solid var(--line-2);border-radius:50%;
-  background:transparent;cursor:pointer;position:relative;
-}
-.nav__burger span{
-  position:absolute;left:12px;right:12px;height:1.5px;background:var(--cocoa);border-radius:2px;
-  transition:transform .3s var(--ease),opacity .2s;
-}
-.nav__burger span:nth-child(1){top:16px}
-.nav__burger span:nth-child(2){top:23px}
-.nav__burger.is-open span:nth-child(1){transform:translateY(3.5px) rotate(45deg)}
-.nav__burger.is-open span:nth-child(2){transform:translateY(-3.5px) rotate(-45deg)}
-
-.sheet{
-  position:fixed;inset:72px 0 auto;z-index:99;background:var(--porcelain);
-  border-bottom:1px solid var(--line);padding:10px var(--pad) 28px;
-  transform:translateY(-12px);opacity:0;visibility:hidden;
-  transition:opacity .25s,transform .3s var(--ease),visibility .25s;
-}
-.sheet.is-open{opacity:1;transform:none;visibility:visible}
-.sheet a{
-  display:block;padding:15px 0;border-bottom:1px solid var(--line);
-  font-family:var(--display);font-size:22px;text-decoration:none;
-  font-variation-settings:"opsz" 30,"SOFT" 90;
-}
-.sheet a:last-of-type{border-bottom:0}
-
-@media(max-width:900px){
-  .nav__links{display:none}
-  .nav__cta{display:none}
-  .nav__burger{display:block}
-}
-
-/* =========================================================
-   HERO
-   ========================================================= */
-.hero{position:relative;overflow:hidden;isolation:isolate;margin-top:-72px;padding-top:72px}
-.hero__bg{position:absolute;inset:0;z-index:-2;overflow:hidden}
-.hero__bg img{
-  width:110%;height:110%;object-fit:cover;object-position:60% 30%;
-  margin:-5% 0 0 -5%;filter:blur(52px) saturate(108%) brightness(1.25);opacity:.42;
-}
-.hero__veil{
-  position:absolute;inset:0;z-index:-1;
-  background:
-    radial-gradient(110% 80% at 8% 14%, rgba(253,250,247,.96) 0%, rgba(253,250,247,.62) 40%, rgba(253,250,247,0) 70%),
-    radial-gradient(90% 70% at 92% 86%, rgba(235,211,202,.6) 0%, rgba(235,211,202,0) 60%),
-    linear-gradient(180deg, rgba(249,242,236,.55) 0%, rgba(244,227,220,.7) 100%);
-}
-.hero__inner{
-  display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(32px,5vw,76px);align-items:center;
-  padding-top:clamp(48px,6vw,84px);padding-bottom:clamp(60px,7vw,100px);
-}
-.hero h1 .l{display:block}
-.hero h1 .accent{color:var(--rose-ink)}
-.hero__lede{margin:28px 0 0;max-width:44ch}
-.hero__actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
-.hero__trust{
-  display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:34px;
-  font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-muted);
-}
-.hero__trust b{color:var(--cocoa);font-weight:600}
-.dot{width:4px;height:4px;border-radius:50%;background:var(--rose);display:inline-block}
-
-/* phone */
-.phone{
-  position:relative;width:100%;max-width:340px;margin-left:auto;aspect-ratio:9/16;
-  border-radius:176px 176px 28px 28px;overflow:hidden;border:8px solid var(--porcelain);
-  box-shadow:var(--shadow-lg);background:var(--blush-2);
-}
-.phone>img{width:100%;height:100%;object-fit:cover;object-position:50% 26%}
-.phone__scrim{
-  position:absolute;inset:0;
-  background:linear-gradient(to top,rgba(37,23,20,.88) 0%,rgba(37,23,20,.4) 38%,rgba(37,23,20,0) 66%);
-}
-.phone__handle{
-  position:absolute;top:26px;left:50%;transform:translateX(-50%);
-  font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--cocoa);
-  background:rgba(253,250,247,.92);padding:7px 15px;border-radius:999px;white-space:nowrap;
-  box-shadow:0 6px 18px -10px rgba(58,38,34,.7);
-}
-.stream{position:absolute;left:0;right:0;bottom:0;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:9px;min-height:58%}
-.stream__label{margin:0 0 3px 4px;font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.72)}
-.cmt{display:flex;align-items:center;gap:9px;opacity:0;transform:translateY(10px)}
-.cmt.is-in{opacity:1;transform:none;transition:opacity .45s ease,transform .5s var(--ease)}
-.cmt__av{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:600;color:var(--cocoa)}
-.cmt__tx{font-size:13.5px;line-height:1.35;color:var(--cocoa);background:rgba(253,250,247,.95);padding:7px 13px;border-radius:16px 16px 16px 5px}
-.cmt__tx b{display:block;font-weight:600;color:var(--rose-ink);font-size:11px;letter-spacing:.03em}
-
-/* =========================================================
-   MARQUEE
-   ========================================================= */
-.marq{background:var(--cocoa);color:var(--on-dark);padding:17px 0;overflow:hidden;position:relative}
-.marq::before,.marq::after{
-  content:"";position:absolute;top:0;bottom:0;width:90px;z-index:2;pointer-events:none;
-}
-.marq::before{left:0;background:linear-gradient(90deg,var(--cocoa),transparent)}
-.marq::after{right:0;background:linear-gradient(270deg,var(--cocoa),transparent)}
-.marq__track{display:flex;width:max-content;animation:slide 44s linear infinite}
-.marq:hover .marq__track{animation-play-state:paused}
-.marq__row{display:flex;align-items:center;gap:44px;padding-right:44px}
-.marq__row span{
-  font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;
-  color:var(--on-dark-muted);
-}
-.marq__row span em{font-style:normal;color:var(--rose)}
-@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-/* =========================================================
-   STATS
-   ========================================================= */
-.stats{background:var(--blush-2)}
-.stats__grid{display:grid;grid-template-columns:repeat(4,1fr);padding-top:44px;padding-bottom:44px;gap:24px;text-align:center}
-.stat{position:relative}
-.stat+.stat::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:1px;background:rgba(58,38,34,.16)}
-.stat__n{font-family:var(--display);font-size:clamp(30px,3.6vw,44px);line-height:1;font-variation-settings:"opsz" 72,"SOFT" 60;font-variant-numeric:tabular-nums}
-.stat__l{font-size:10.5px;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--ink-muted);margin-top:10px}
-@media(max-width:760px){
-  .stats__grid{grid-template-columns:1fr 1fr;gap:30px 24px}
-  .stat:nth-child(3)::before{display:none}
-}
-
-/* =========================================================
-   SECTIONS
-   ========================================================= */
-.sec{padding-top:clamp(76px,9.5vw,130px);padding-bottom:clamp(76px,9.5vw,130px)}
-.sec--cream{background:var(--cream)}
-.sec--porcelain{background:var(--porcelain)}
-.sec--blush{background:var(--blush)}
-.sec--dark{background:var(--cocoa);color:var(--on-dark)}
-.sec__head{max-width:60ch}
-.sec__head p{color:var(--ink-muted);margin:20px 0 0}
-.sec--dark .sec__head p{color:var(--on-dark-muted)}
-
-/* audience */
-.aud{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(30px,5vw,70px);align-items:center}
-.aud__fig{position:relative}
-.aud__img{
-  position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:210px 210px 24px 24px;
-  border:9px solid var(--porcelain);box-shadow:var(--shadow);
-}
-.aud__img img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
-.aud__badge{
-  position:absolute;right:-14px;bottom:28px;background:var(--cocoa);color:var(--on-dark);
-  border-radius:var(--r);padding:16px 20px;box-shadow:var(--shadow);max-width:190px;
-}
-.aud__badge b{display:block;font-family:var(--display);font-size:27px;line-height:1;font-variation-settings:"opsz" 40,"SOFT" 60}
-.aud__badge span{display:block;font-size:10px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--on-dark-muted);margin-top:7px}
-.cards{display:grid;gap:14px;margin-top:34px}
-.card{
-  background:var(--porcelain);border:1px solid var(--line);border-radius:var(--r);padding:25px 28px;
-  transition:transform .3s var(--ease),box-shadow .3s,border-color .3s;
-}
-.card h3{margin-bottom:9px;color:var(--rose-ink)}
-.card p{margin:0;color:var(--ink-muted);font-size:15.5px}
-
-/* =========================================================
-   PORTFOLIO
-   ========================================================= */
-.roll{
-  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:44px;
-  background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
-}
-.roll__i{background:var(--porcelain);padding:24px 22px;text-align:center}
-.roll__i b{display:block;font-family:var(--display);font-size:clamp(26px,3vw,36px);line-height:1;font-variation-settings:"opsz" 60,"SOFT" 60;font-variant-numeric:tabular-nums}
-.roll__i span{display:block;font-size:10px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--ink-muted);margin-top:8px}
-@media(max-width:700px){.roll{grid-template-columns:1fr 1fr}}
-
-.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,26px);margin-top:26px}
-.vid{
-  background:var(--porcelain);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
-  display:flex;flex-direction:column;
-  transition:transform .3s var(--ease),box-shadow .3s,border-color .3s;
-}
-.vid__frame{position:relative;aspect-ratio:9/16;background:linear-gradient(160deg,var(--blush) 0%,var(--blush-2) 100%);border-bottom:1px solid var(--line)}
-.vid__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
-.vid__load{
-  position:absolute;inset:0;display:grid;place-content:center;gap:12px;justify-items:center;
-  color:var(--rose-ink);font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
-}
-.vid__load::before{
-  content:"";width:42px;height:42px;border-radius:50%;border:1.5px solid rgba(158,90,82,.35);
-  border-top-color:var(--rose-ink);animation:spin 1s linear infinite;
-}
-@keyframes spin{to{transform:rotate(360deg)}}
-.vid__load.is-fallback::before{display:none}
-.vid__load.is-fallback a{color:var(--rose-ink);text-decoration:none;border-bottom:1px solid rgba(158,90,82,.4);padding-bottom:3px}
-.vid__rank{
-  position:absolute;top:12px;left:12px;z-index:2;background:rgba(253,250,247,.93);
-  border-radius:999px;padding:5px 11px;font-size:10px;font-weight:600;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--rose-ink);
-}
-.vid__body{padding:21px 23px 23px;display:flex;flex-direction:column;flex:1}
-.vid__cap{font-family:var(--display);font-size:17.5px;line-height:1.3;margin:0;font-variation-settings:"opsz" 24,"SOFT" 90}
-.vid__tags{margin:9px 0 0;font-size:12.5px;color:var(--rose-ink);font-weight:600}
-.vid__views{display:flex;align-items:baseline;gap:9px;margin:18px 0 0;padding-top:17px;border-top:1px solid var(--line)}
-.vid__views b{font-family:var(--display);font-size:32px;line-height:1;font-variation-settings:"opsz" 60,"SOFT" 60;font-variant-numeric:tabular-nums}
-.vid__views span{font-size:10.5px;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--ink-muted)}
-.vid__m{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:16px}
-.vid__m div{background:var(--blush);border-radius:var(--r-sm);padding:11px 6px;text-align:center}
-.vid__m b{display:block;font-family:var(--display);font-size:17px;line-height:1.1;font-variation-settings:"opsz" 20,"SOFT" 60;font-variant-numeric:tabular-nums}
-.vid__m span{display:block;font-size:9px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-muted);margin-top:4px}
-.vid__link{margin-top:17px;font-size:11.5px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;text-decoration:none;color:var(--rose-ink)}
-.vids__note{margin-top:28px;font-size:14.5px;color:var(--ink-muted);font-style:italic;max-width:64ch}
-@media(max-width:980px){.vids{grid-template-columns:1fr 1fr}}
-@media(max-width:620px){.vids{grid-template-columns:1fr;max-width:400px;margin-left:auto;margin-right:auto}}
-
-/* =========================================================
-   IMAGE BREAK
-   ========================================================= */
-.break{position:relative;height:clamp(240px,34vw,420px);overflow:hidden}
-.break img{width:100%;height:100%;object-fit:cover;object-position:50% 24%}
-.break__tint{position:absolute;inset:0;background:linear-gradient(rgba(244,227,220,.26),rgba(201,139,130,.3))}
-
-/* =========================================================
-   OFFERS
-   ========================================================= */
-.track{margin-top:48px}
-.track__tag{display:inline-flex;align-items:center;gap:11px;margin-bottom:19px;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--on-dark-muted)}
-.track__tag::before{content:"";width:30px;height:1px;background:var(--rose)}
-
-.gifted{
-  background:linear-gradient(152deg,var(--blush) 0%,var(--blush-2) 100%);color:var(--cocoa);
-  border-radius:var(--r-lg);padding:clamp(28px,4vw,50px);
-  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:start;
-  box-shadow:var(--shadow);
-}
-.gifted__kicker{margin:0 0 17px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--rose-ink)}
-.gifted h3{font-size:clamp(26px,3.3vw,40px);line-height:1.1;font-variation-settings:"opsz" 110,"SOFT" 90}
-.gifted p{margin:17px 0 0;font-size:16px;color:var(--ink-muted)}
-.gifted__note{margin-top:23px;padding-top:19px;border-top:1px solid rgba(58,38,34,.17);font-size:14.5px;font-style:italic}
-.checks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.checks li{display:flex;gap:11px;font-size:15.5px;line-height:1.45}
-.checks li::before{content:"✓";font-size:13px;color:var(--rose-ink);margin-top:2px}
-
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
-.tier{
-  position:relative;background:var(--cocoa-3);border:1px solid var(--line-dark);border-radius:var(--r);
-  padding:32px 28px 34px;display:flex;flex-direction:column;
-  transition:transform .3s var(--ease),border-color .3s;
-}
-.tier--flag{border-color:rgba(201,139,130,.6);background:#5B4039}
-.tier__flag{
-  position:absolute;top:-11px;left:28px;background:var(--rose);color:var(--cocoa-2);
-  font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
-  padding:5px 12px;border-radius:999px;
-}
-.tier__name{font-family:var(--display);font-size:24px;font-variation-settings:"opsz" 30,"SOFT" 90;transition:color .25s}
-.tier__meta{margin-top:8px;font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--rose)}
-.tier__price{font-family:var(--display);font-size:40px;line-height:1;margin:22px 0 5px;font-variation-settings:"opsz" 72,"SOFT" 60}
-.tier__price small{font-family:var(--body);font-size:14px;color:var(--on-dark-muted)}
-.tier__was{font-size:12.5px;color:var(--on-dark-muted);margin-bottom:24px}
-.tier__was s{opacity:.6}
-.tier .checks{margin-top:auto;padding-top:4px}
-.tier .checks li{color:var(--on-dark);font-size:14.5px}
-.tier .checks li::before{color:var(--rose)}
-.tier__foot{margin-top:23px;padding-top:19px;border-top:1px solid var(--line-dark);font-size:13.5px;font-style:italic;color:var(--on-dark-muted)}
-.fineprint{margin-top:36px;font-size:14px;line-height:1.8;color:var(--on-dark-muted);max-width:72ch}
-
-/* =========================================================
-   PROCESS
-   ========================================================= */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
-.step{background:var(--porcelain);border:1px solid var(--line);border-radius:var(--r);padding:28px 26px 32px;transition:transform .3s var(--ease),border-color .3s,box-shadow .3s}
-.step__n{
-  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;
-  background:var(--blush-2);color:var(--rose-ink);font-family:var(--display);font-size:16px;
-  font-variation-settings:"opsz" 20,"SOFT" 60;transition:background .3s,color .3s;
-}
-.step h3{margin:17px 0 9px;font-size:19px}
-.step p{margin:0;font-size:15px;color:var(--ink-muted)}
-@media(max-width:880px){.steps{grid-template-columns:1fr 1fr}}
-
-/* =========================================================
-   CONTACT
-   ========================================================= */
-.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,72px);align-items:start}
-.contact__aside p{color:var(--on-dark-muted);margin:20px 0 0;max-width:40ch}
-.contact__list{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:16px}
-.contact__list li{display:flex;gap:13px;font-size:15px;color:var(--on-dark);line-height:1.5}
-.contact__list li::before{content:"✦";color:var(--rose);font-size:13px;margin-top:2px}
-.contact__alt{margin-top:34px;padding-top:24px;border-top:1px solid var(--line-dark);font-size:14px;color:var(--on-dark-muted)}
-.contact__alt a{color:var(--rose);text-decoration:none;border-bottom:1px solid rgba(201,139,130,.4);padding-bottom:1px}
-
-.form{background:var(--porcelain);border-radius:var(--r-lg);padding:clamp(26px,3.4vw,42px);box-shadow:var(--shadow-lg)}
-.form__grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.field{display:flex;flex-direction:column;gap:8px}
-.field--full{grid-column:1/-1}
-.field label{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted)}
-.field label span{color:var(--rose-ink)}
-.field input,.field select,.field textarea{
-  font:inherit;font-size:15.5px;color:var(--cocoa);background:var(--cream);
-  border:1px solid var(--line);border-radius:var(--r-sm);padding:13px 15px;width:100%;
-  transition:border-color .22s,background .22s,box-shadow .22s;
-}
-.field textarea{resize:vertical;min-height:120px;line-height:1.5}
-.field select{appearance:none;cursor:pointer;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%237C615A' stroke-width='1.6'/%3E%3C/svg%3E");
-  background-repeat:no-repeat;background-position:right 15px center;padding-right:40px;
-}
-.field input:focus,.field select:focus,.field textarea:focus{
-  outline:none;border-color:var(--rose);background:var(--porcelain);
-  box-shadow:0 0 0 3px rgba(201,139,130,.16);
-}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-.form__foot{margin-top:24px;display:flex;flex-direction:column;gap:14px}
-.form__fine{font-size:12.5px;color:var(--ink-muted);text-align:center;margin:0}
-.form__msg{margin:0;font-size:14.5px;padding:14px 16px;border-radius:var(--r-sm);display:none;line-height:1.5}
-.form__msg.is-on{display:block}
-.form__msg.ok{background:rgba(158,90,82,.08);color:var(--rose-ink);border:1px solid rgba(158,90,82,.22)}
-.form__msg.err{background:rgba(160,60,40,.07);color:#8E3B2C;border:1px solid rgba(160,60,40,.22)}
-.form__msg a{color:inherit}
-@media(max-width:980px){.contact{grid-template-columns:1fr}}
-@media(max-width:560px){.form__grid{grid-template-columns:1fr}}
-
-/* =========================================================
-   FOOTER
-   ========================================================= */
-.foot{background:var(--cocoa-2);color:var(--on-dark-muted)}
-.foot__top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;padding-top:56px;padding-bottom:44px}
-.foot__mark{font-family:var(--display);font-size:28px;color:var(--on-dark);font-variation-settings:"opsz" 50,"SOFT" 90;letter-spacing:-.015em}
-.foot__mark em{font-style:italic;color:var(--rose);font-variation-settings:"opsz" 50,"SOFT" 100,"WONK" 1}
-.foot__blurb{margin:14px 0 0;font-size:14.5px;max-width:34ch;line-height:1.6}
-.foot h4{font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dark);font-family:var(--body);margin:0 0 16px}
-.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:11px;font-size:14.5px}
-.foot a{text-decoration:none;transition:color .22s}
-.foot__bar{
-  border-top:1px solid var(--line-dark);padding-top:24px;padding-bottom:30px;
-  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
-  font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;
-}
-@media(max-width:780px){.foot__top{grid-template-columns:1fr 1fr}.foot__brand{grid-column:1/-1}}
-
-/* =========================================================
-   LINK + VISITED (beats host-theme a:visited rules)
-   ========================================================= */
-.nav__mark:link,.nav__mark:visited{color:var(--cocoa)}
-.nav__mark:link em,.nav__mark:visited em{color:var(--rose-ink)}
-.nav__links a:link,.nav__links a:visited{color:var(--ink-muted)}
-.nav__cta:link,.nav__cta:visited{color:var(--porcelain)}
-.sheet a:link,.sheet a:visited{color:var(--cocoa)}
-.btn:link,.btn:visited{color:inherit}
-.btn--fill:link,.btn--fill:visited{color:var(--porcelain)}
-.btn--ghost:link,.btn--ghost:visited,.btn--cream:link,.btn--cream:visited{color:var(--rose-ink)}
-.vid__link:link,.vid__link:visited{color:var(--rose-ink)}
-.contact__alt a:link,.contact__alt a:visited{color:var(--rose)}
-.foot a:link,.foot a:visited{color:var(--on-dark-muted)}
-
-/* =========================================================
-   HOVER (pointer devices only, so nothing sticks on touch)
-   ========================================================= */
-@media (hover:hover) and (pointer:fine){
-  .nav__links a:hover{color:var(--rose-ink)}
-  .nav__links a:hover::after{transform:scaleX(1)}
-  .nav__mark:hover em{color:var(--cocoa)}
-  .nav__cta:hover{background:var(--cocoa);transform:translateY(-1px)}
-  .btn--fill:hover{background:var(--cocoa);transform:translateY(-2px)}
-  .btn--ghost:hover{background:var(--porcelain);border-color:var(--rose-ink);transform:translateY(-2px)}
-  .btn--cream:hover{background:#fff;transform:translateY(-2px)}
-  .card:hover{transform:translateY(-3px);border-color:rgba(201,139,130,.7);box-shadow:var(--shadow)}
-  .aud__img:hover img{transform:scale(1.045)}
-  .vid:hover{transform:translateY(-5px);border-color:rgba(201,139,130,.7);box-shadow:var(--shadow)}
-  .vid__link:hover{color:var(--cocoa)}
-  .tier:hover{transform:translateY(-4px);border-color:rgba(201,139,130,.65)}
-  .tier:hover .tier__name{color:var(--rose)}
-  .step:hover{transform:translateY(-4px);border-color:rgba(201,139,130,.7);box-shadow:var(--shadow)}
-  .step:hover .step__n{background:var(--rose-ink);color:var(--porcelain)}
-  .foot a:hover{color:var(--rose)}
-  .sheet a:hover{color:var(--rose-ink)}
-  .contact__alt a:hover{color:var(--on-dark)}
-}
-
-/* =========================================================
-   REVEAL
-   ========================================================= */
-.rv{opacity:0;transform:translateY(22px)}
-.rv.is-in{opacity:1;transform:none;transition:opacity .75s ease,transform .75s var(--ease)}
-
-@media(max-width:980px){
-  .hero__inner{grid-template-columns:1fr;gap:46px}
-  .phone{margin:0 auto}
-  .aud{grid-template-columns:1fr}
-  .aud__fig{max-width:400px}
-  .aud__badge{right:0}
-  .gifted{grid-template-columns:1fr}
-  .tiers{grid-template-columns:1fr}
-}
-
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .rv,.cmt{opacity:1;transform:none}
-  .marq__track{animation:none}
-}
-</style>
+<link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
-<div class="progress" aria-hidden="true"><div class="progress__bar" id="bar"></div></div>
 
-<!-- ============ NAV ============ -->
 <nav class="nav" id="nav">
   <div class="wrap nav__inner">
-    <a class="nav__mark" href="#top">Charley <em>Thompson</em></a>
+    <a class="nav__mark" href="/">Charley <em>Thompson</em></a>
     <div class="nav__links">
-      <a href="#audience">Audience</a>
-      <a href="#work">Recent work</a>
-      <a href="#collab">Work with me</a>
-      <a href="#process">How it runs</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="/work-with-me">Rates</a>
     </div>
-    <a class="nav__cta" href="#contact">Start a collab</a>
+    <a class="nav__cta" href="/work-with-me#contact">Get in touch</a>
     <button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="sheet">
       <span></span><span></span>
     </button>
   </div>
 </nav>
 <div class="sheet" id="sheet">
-  <a href="#audience">Audience</a>
-  <a href="#work">Recent work</a>
-  <a href="#collab">Work with me</a>
-  <a href="#process">How it runs</a>
-  <a href="#contact">Start a collab</a>
+  <a href="#work">Work</a>
+  <a href="#about">About</a>
+  <a href="/work-with-me">Rates</a>
+  <a href="/work-with-me#contact">Get in touch</a>
 </div>
 
 <!-- ============ HERO ============ -->
 <header class="hero" id="top">
-  <div class="hero__bg" aria-hidden="true">
-    <img src="/img/hero.png" alt=""
-         onerror="this.onerror=null;this.src='https://bycharleyt.com/wp-content/uploads/2026/04/Hero_Charley-1.png'">
-  </div>
-  <div class="hero__veil" aria-hidden="true"></div>
-
+  <div class="hero__glow" aria-hidden="true"></div>
   <div class="wrap hero__inner">
     <div class="rv">
-      <p class="eyebrow eyebrow--light">TikTok creator · Womenswear · TikTok Shop</p>
-      <h1>
-        <span class="l">Try-ons that end</span>
-        <span class="l">with <em class="swash accent">"link?"</em></span>
-      </h1>
-      <p class="lede hero__lede">
-        I'm Charley. I make shoppable try-on videos for womenswear brands, filmed the way a best
-        friend would show you something she just bought. <strong>My audience is women 18 to 30, and
-        they buy.</strong>
+      <p class="eyebrow">TikTok creator · Womenswear</p>
+      <h1>Hi, I'm <em>Charley</em>.</h1>
+      <p class="hero__line">
+        I make try-on videos for womenswear brands. The kind where you watch it once
+        and go looking for the dress. <strong>Here's some of my recent work.</strong>
       </p>
       <div class="hero__actions">
-        <a class="btn btn--fill" href="#collab">Ways to work together</a>
-        <a class="btn btn--ghost" href="#work">See the numbers</a>
+        <a class="btn btn--fill" href="#work">See the work</a>
+        <a class="btn btn--ghost" href="/work-with-me">Work with me</a>
       </div>
-      <p class="hero__trust">
-        <b>19.2M views</b> across recent try-ons
-        <span class="dot" aria-hidden="true"></span>
-        <b>TikTok Shop</b> affiliate active
-        <span class="dot" aria-hidden="true"></span>
-        <b>Gifted collabs</b> open now
-      </p>
     </div>
-
     <div class="rv">
-      <div class="phone">
-        <img src="/img/charley-field.jpg" alt="Charley Thompson in a field wearing a white dress"
-             onerror="this.onerror=null;this.src='https://bycharleyt.com/wp-content/uploads/2026/04/Charley3-scaled-e1775958712459.jpg'">
-        <div class="phone__scrim" aria-hidden="true"></div>
-        <span class="phone__handle">@charley_thompson07</span>
-        <div class="stream" id="stream" aria-label="Typical comments on a try-on video">
-          <p class="stream__label">Under every try-on</p>
-        </div>
+      <div class="hero__photo">
+        <img src="/img/hero.png" alt="Charley Thompson"
+             onerror="this.onerror=null;this.src='https://bycharleyt.com/wp-content/uploads/2026/04/Hero_Charley-1.png'">
       </div>
     </div>
   </div>
 </header>
 
-<!-- ============ MARQUEE ============ -->
-<div class="marq" aria-hidden="true">
-  <div class="marq__track" id="marq">
-    <div class="marq__row">
-      <span><em>6.4M</em> views · blue wedding guest dress</span>
-      <span><em>14.7K</em> saves on one try-on</span>
-      <span><em>1M</em> total likes</span>
-      <span><em>18&ndash;30</em> US women</span>
-      <span><em>TikTok Shop</em> affiliate</span>
-      <span><em>42.3K</em> saves across six videos</span>
-    </div>
+<div class="ticker">
+  <div class="wrap ticker__inner">
+    <span><b>13.5K</b> followers</span>
+    <span class="ticker__dot" aria-hidden="true"></span>
+    <span><b>1M</b> total likes</span>
+    <span class="ticker__dot" aria-hidden="true"></span>
+    <span><b>19.2M</b> views on recent try-ons</span>
+    <span class="ticker__dot" aria-hidden="true"></span>
+    <span><b>TikTok Shop</b> affiliate</span>
   </div>
 </div>
 
-<!-- ============ STATS ============ -->
-<section class="stats">
-  <div class="wrap stats__grid">
-    <div class="stat"><div class="stat__n" data-count="13.5" data-suffix="K">13.5K</div><div class="stat__l">Followers</div></div>
-    <div class="stat"><div class="stat__n" data-count="1" data-suffix="M">1M</div><div class="stat__l">Total likes</div></div>
-    <div class="stat"><div class="stat__n" data-count="19.2" data-suffix="M">19.2M</div><div class="stat__l">Views, six recent try-ons</div></div>
-    <div class="stat"><div class="stat__n">18&ndash;30</div><div class="stat__l">Core audience, women</div></div>
-  </div>
-</section>
-
-<!-- ============ AUDIENCE ============ -->
-<section class="sec sec--cream" id="audience">
-  <div class="wrap aud">
-    <div class="aud__fig rv">
-      <div class="aud__img">
-        <img src="/img/charley-studio.jpg" alt="Charley Thompson studio portrait"
-             onerror="this.onerror=null;this.src='https://bycharleyt.com/wp-content/uploads/2026/04/Charley4-1-scaled.jpg'">
-      </div>
-      <div class="aud__badge">
-        <b>42.3K</b>
-        <span>Saves across six recent try-ons</span>
-      </div>
-    </div>
-    <div class="rv">
-      <p class="eyebrow eyebrow--light"><i>01</i> Who's watching</p>
-      <h2>Content that converts,<br>not just performs</h2>
-      <p class="lede" style="margin-top:20px">
-        My audience follows me for one thing: honest try-ons of pieces I'm actually excited about.
-        That trust shows up where it matters, in TikTok Shop sales and comment sections asking for
-        the link. I only take on brands whose pieces I'd wear anyway, so the video never feels like an ad.
-      </p>
-      <div class="cards">
-        <div class="card">
-          <h3>Shoppers, not scrollers</h3>
-          <p>Saves run high on my try-ons, and a save is the closest free signal to purchase intent there is. People save a dress when they plan to come back for it.</p>
-        </div>
-        <div class="card">
-          <h3>US-based women, 18 to 30</h3>
-          <p>Core 18 to 24, reaching to 30. College, first jobs, wedding and event season, and everyday wardrobe building.</p>
-        </div>
-        <div class="card">
-          <h3>Three lanes I'm strongest in</h3>
-          <p>Wedding guest and occasion dresses. Cozy basics and loungewear. Everyday intimates, layering, and athleisure.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ WORK ============ -->
-<section class="sec sec--porcelain" id="work">
+<section class="sec" id="work">
   <div class="wrap">
     <div class="sec__head rv">
-      <p class="eyebrow eyebrow--light"><i>02</i> Recent work</p>
-      <h2>What a try-on looks like<br>when it lands</h2>
-      <p>Six videos from my page, with the numbers TikTok shows on each. Same format I'd film for your product: natural light, no script, the piece doing the talking.</p>
+      <p class="eyebrow">Recent work</p>
+      <h2>Six try-ons, and how they did</h2>
+      <p>Natural light, no script, the piece doing the talking. Numbers straight from TikTok.</p>
+    </div>
+
+    <div class="vids rv">
+
+      <article class="vid">
+        <div class="vid__frame" data-tt="7679634204010827022"><div class="vid__load">Loading</div></div>
+        <div class="vid__body">
+          <span class="vid__tag">Wedding guest</span>
+          <p class="vid__cap">Blue wedding guest dress</p>
+          <div class="vid__views"><b>6.4M</b><span>Views</span></div>
+          <p class="vid__rest">216.5K likes <i>·</i> 11.2K saves <i>·</i> 1,916 shares</p>
+          <a class="vid__link" href="https://www.tiktok.com/@charley_thompson07/video/7679634204010827022" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>
+        </div>
+      </article>
+
+      <article class="vid">
+        <div class="vid__frame" data-tt="7669504214086749454"><div class="vid__load">Loading</div></div>
+        <div class="vid__body">
+          <span class="vid__tag">Most saved</span>
+          <p class="vid__cap">Obsessed with this dress</p>
+          <div class="vid__views"><b>6.1M</b><span>Views</span></div>
+          <p class="vid__rest">213.4K likes <i>·</i> 14.7K saves <i>·</i> 2,449 shares</p>
+          <a class="vid__link" href="https://www.tiktok.com/@charley_thompson07/video/7669504214086749454" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>
+        </div>
+      </article>
+
+      <article class="vid">
+        <div class="vid__frame" data-tt="7606491167831756046"><div class="vid__load">Loading</div></div>
+        <div class="vid__body">
+          <span class="vid__tag">Intimates</span>
+          <p class="vid__cap">Lace layering piece</p>
+          <div class="vid__views"><b>2.3M</b><span>Views</span></div>
+          <p class="vid__rest">44.6K likes <i>·</i> 5,712 saves <i>·</i> 430 shares</p>
+          <a class="vid__link" href="https://www.tiktok.com/@charley_thompson07/video/7606491167831756046" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>
+        </div>
+      </article>
+
+      <article class="vid">
+        <div class="vid__frame" data-tt="7669501499361316110"><div class="vid__load">Loading</div></div>
+        <div class="vid__body">
+          <span class="vid__tag">Occasion</span>
+          <p class="vid__cap">Blush tulle midi</p>
+          <div class="vid__views"><b>1.9M</b><span>Views</span></div>
+          <p class="vid__rest">60.4K likes <i>·</i> 3,643 saves <i>·</i> 677 shares</p>
+          <a class="vid__link" href="https://www.tiktok.com/@charley_thompson07/video/7669501499361316110" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>
+        </div>
+      </article>
+
+      <article class="vid">
+        <div class="vid__frame" data-tt="7669466361873173774"><div class="vid__load">Loading</div></div>
+        <div class="vid__body">
+          <span class="vid__tag">Real wedding</span>
+          <p class="vid__cap">Wedding guest, real wedding</p>
+          <div class="vid__views"><b>1.5M</b><span>Views</span></div>
+          <p class="vid__rest">37.1K likes <i>·</i> 3,155 saves <i>·</i> 531 shares</p>
+          <a class="vid__link" href="https://www.tiktok.com/@charley_thompson07/video/7669466361873173774" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>
+        </div>
+      </article>
+
+      <article class="vid">
+        <div class="vid__frame" data-tt="7693590500183428366"><div class="vid__load">Loading</div></div>
+        <div class="vid__body">
+          <span class="vid__tag">Bridal</span>
+          <p class="vid__cap">Bridal and engagement</p>
+          <div class="vid__views"><b>1.0M</b><span>Views</span></div>
+          <p class="vid__rest">19.2K likes <i>·</i> 3,888 saves <i>·</i> 860 shares</p>
+          <a class="vid__link" href="https://www.tiktok.com/@charley_thompson07/video/7693590500183428366" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>
+        </div>
+      </article>
+
     </div>
 
     <div class="roll rv">
@@ -702,341 +164,87 @@ h3{font-size:21px;line-height:1.26;font-variation-settings:"opsz" 24,"SOFT" 90}
       <div class="roll__i"><b data-count="6.8" data-suffix="K">6.8K</b><span>Shares</span></div>
     </div>
 
-    <div class="vids rv">
-
-      <article class="vid">
-        <div class="vid__frame" data-tt="7679634204010827022">
-          <span class="vid__rank">Top video</span>
-          <div class="vid__load">Loading</div>
-        </div>
-        <div class="vid__body">
-          <p class="vid__cap">Blue wedding guest dress</p>
-          <p class="vid__tags">#weddingguestdress #elegant</p>
-          <div class="vid__views"><b>6.4M</b><span>Views</span></div>
-          <div class="vid__m">
-            <div><b>216.5K</b><span>Likes</span></div>
-            <div><b>11.2K</b><span>Saves</span></div>
-            <div><b>1,916</b><span>Shares</span></div>
-          </div>
-          <a class="vid__link" href="https://www.tiktok.com/@charley_thompson07/video/7679634204010827022" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>
-        </div>
-      </article>
-
-      <article class="vid">
-        <div class="vid__frame" data-tt="7669504214086749454">
-          <span class="vid__rank">Most saved</span>
-          <div class="vid__load">Loading</div>
-        </div>
-        <div class="vid__body">
-          <p class="vid__cap">Obsessed with this dress</p>
-          <p class="vid__tags">#dress #weddingguestdress #outfit</p>
-          <div class="vid__views"><b>6.1M</b><span>Views</span></div>
-          <div class="vid__m">
-            <div><b>213.4K</b><span>Likes</span></div>
-            <div><b>14.7K</b><span>Saves</span></div>
-            <div><b>2,449</b><span>Shares</span></div>
-          </div>
-          <a class="vid__link" href="https://www.tiktok.com/@charley_thompson07/video/7669504214086749454" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>
-        </div>
-      </article>
-
-      <article class="vid">
-        <div class="vid__frame" data-tt="7606491167831756046">
-          <span class="vid__rank">Intimates</span>
-          <div class="vid__load">Loading</div>
-        </div>
-        <div class="vid__body">
-          <p class="vid__cap">Lace layering piece</p>
-          <p class="vid__tags">#lacebra #layering #flattering</p>
-          <div class="vid__views"><b>2.3M</b><span>Views</span></div>
-          <div class="vid__m">
-            <div><b>44.6K</b><span>Likes</span></div>
-            <div><b>5,712</b><span>Saves</span></div>
-            <div><b>430</b><span>Shares</span></div>
-          </div>
-          <a class="vid__link" href="https://www.tiktok.com/@charley_thompson07/video/7606491167831756046" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>
-        </div>
-      </article>
-
-      <article class="vid">
-        <div class="vid__frame" data-tt="7669501499361316110">
-          <div class="vid__load">Loading</div>
-        </div>
-        <div class="vid__body">
-          <p class="vid__cap">Blush tulle midi</p>
-          <p class="vid__tags">#weddingguestdress #dress #elegant</p>
-          <div class="vid__views"><b>1.9M</b><span>Views</span></div>
-          <div class="vid__m">
-            <div><b>60.4K</b><span>Likes</span></div>
-            <div><b>3,643</b><span>Saves</span></div>
-            <div><b>677</b><span>Shares</span></div>
-          </div>
-          <a class="vid__link" href="https://www.tiktok.com/@charley_thompson07/video/7669501499361316110" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>
-        </div>
-      </article>
-
-      <article class="vid">
-        <div class="vid__frame" data-tt="7669466361873173774">
-          <div class="vid__load">Loading</div>
-        </div>
-        <div class="vid__body">
-          <p class="vid__cap">Wedding guest, real wedding</p>
-          <p class="vid__tags">#wedding #weddingguest #dress</p>
-          <div class="vid__views"><b>1.5M</b><span>Views</span></div>
-          <div class="vid__m">
-            <div><b>37.1K</b><span>Likes</span></div>
-            <div><b>3,155</b><span>Saves</span></div>
-            <div><b>531</b><span>Shares</span></div>
-          </div>
-          <a class="vid__link" href="https://www.tiktok.com/@charley_thompson07/video/7669466361873173774" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>
-        </div>
-      </article>
-
-      <article class="vid">
-        <div class="vid__frame" data-tt="7693590500183428366">
-          <span class="vid__rank">Bridal</span>
-          <div class="vid__load">Loading</div>
-        </div>
-        <div class="vid__body">
-          <p class="vid__cap">Bridal and engagement</p>
-          <p class="vid__tags">#brides #bridalera #bridalshower</p>
-          <div class="vid__views"><b>1.0M</b><span>Views</span></div>
-          <div class="vid__m">
-            <div><b>19.2K</b><span>Likes</span></div>
-            <div><b>3,888</b><span>Saves</span></div>
-            <div><b>860</b><span>Shares</span></div>
-          </div>
-          <a class="vid__link" href="https://www.tiktok.com/@charley_thompson07/video/7693590500183428366" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>
-        </div>
-      </article>
-
-    </div>
-
-    <p class="vids__note">
-      Watch the saves column rather than the likes. A like is a reaction, a save is someone filing
-      the piece away to buy. The bridal video has a fraction of the likes of the top two and nearly
-      the same saves, which tells you exactly who is watching it.
+    <p class="note rv">
+      Saves are the number I'd watch. A like is a reaction, a save is someone filing the piece
+      away to buy later.
     </p>
   </div>
 </section>
 
-<!-- ============ BREAK ============ -->
-<section class="break" aria-hidden="true">
-  <img src="/img/charley-field2.jpg" alt=""
-       onerror="this.onerror=null;this.src='https://bycharleyt.com/wp-content/uploads/2026/04/Charley6-1-scaled.jpg'">
-  <div class="break__tint"></div>
-</section>
-
-<!-- ============ OFFERS ============ -->
-<section class="sec sec--dark" id="collab">
-  <div class="wrap">
-    <div class="sec__head rv">
-      <p class="eyebrow eyebrow--dark"><i>03</i> Ways to work together</p>
-      <h2>Start with product.<br>Pay me when it sells.</h2>
-      <p>
-        Every collab includes a commission piece, so I only really win when you do. If we've never
-        worked together, the first two options are built to make saying yes easy: one costs you
-        nothing but the product, and the other is a one-time intro rate for your first video.
-      </p>
-    </div>
-
-    <div class="track rv">
-      <p class="track__tag">Option one · No cash</p>
-      <div class="gifted">
-        <div>
-          <p class="gifted__kicker">Gifted collab · product only</p>
-          <h3>Send the piece.<br>I earn only on what sells.</h3>
-          <p>
-            The lowest-risk way to find out whether creator content works for your brand. You cover
-            the product and shipping, I cover concept, filming, editing, and posting. My upside comes
-            entirely from commission on the sales I drive, which means I'm asking for a rate above
-            your standard affiliate offer, and I'm motivated to actually move units.
-          </p>
-          <p class="gifted__note">Best first step if you've never worked with a creator, or you want to see my numbers before spending budget.</p>
-        </div>
-        <ul class="checks">
-          <li>One shoppable TikTok try-on, 15 to 45 seconds</li>
-          <li>Concept, filming, editing, captions, and posting</li>
-          <li>TikTok Shop affiliate link in the video and comments</li>
-          <li>Commission rate agreed up front, above your standard affiliate offer</li>
-          <li>The piece stays on my page permanently</li>
-          <li>Performance recap once the video has run</li>
-        </ul>
+<!-- ============ ABOUT ============ -->
+<section class="sec sec--cream" id="about">
+  <div class="wrap about">
+    <div class="about__fig rv">
+      <div class="about__img">
+        <img src="/img/charley-studio.jpg" alt="Charley Thompson"
+             onerror="this.onerror=null;this.src='https://bycharleyt.com/wp-content/uploads/2026/04/Charley4-1-scaled.jpg'">
+      </div>
+      <div class="about__badge">
+        <b>42.3K</b>
+        <span>Saves across six recent try-ons</span>
       </div>
     </div>
-
-    <div class="track rv">
-      <p class="track__tag">Option two · Paid, with commission on top</p>
-      <div class="tiers">
-
-        <div class="tier tier--flag">
-          <span class="tier__flag">New brands</span>
-          <div class="tier__name">First video</div>
-          <div class="tier__meta">Test the fit</div>
-          <div class="tier__price">$125</div>
-          <div class="tier__was"><s>$175 standard</s> · one-time intro rate</div>
-          <ul class="checks">
-            <li>1 shoppable TikTok try-on</li>
-            <li>Concept, shoot, edit, post</li>
-            <li>Affiliate link plus commission</li>
-            <li>One round of revisions</li>
-            <li>Performance recap</li>
-          </ul>
-          <p class="tier__foot">Where most brands start when they want a paid, scheduled post.</p>
-        </div>
-
-        <div class="tier">
-          <div class="tier__name">Monthly partner</div>
-          <div class="tier__meta">Build momentum</div>
-          <div class="tier__price">$325<small>/mo</small></div>
-          <div class="tier__was">3 videos · $108 each</div>
-          <ul class="checks">
-            <li>3 videos per month</li>
-            <li>Organic repost rights</li>
-            <li>Priority scheduling around launches</li>
-            <li>Commission on all three</li>
-            <li>Monthly performance recap</li>
-          </ul>
-          <p class="tier__foot">Three posts is roughly where the algorithm starts recognizing your brand on my page.</p>
-        </div>
-
-        <div class="tier">
-          <div class="tier__name">Full partner</div>
-          <div class="tier__meta">Own the lane</div>
-          <div class="tier__price">$600<small>/mo</small></div>
-          <div class="tier__was">6 videos · $100 each</div>
-          <ul class="checks">
-            <li>6 videos per month</li>
-            <li>Spark Ads whitelisting included</li>
-            <li>Category exclusivity while we're working</li>
-            <li>Raw footage for your own channels</li>
-            <li>Commission plus a launch slot each month</li>
-          </ul>
-          <p class="tier__foot">For brands ready to treat creator content as a channel, not a test.</p>
-        </div>
-
-      </div>
-      <p class="fineprint">
-        Rates are flat, per brand, and include usage on my channels. Paid ads usage beyond Spark Ads
-        is quoted separately. Everything is scoped in writing before anything ships, and I'm happy to
-        talk numbers once I understand what you're launching.
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PROCESS ============ -->
-<section class="sec sec--blush" id="process">
-  <div class="wrap">
-    <div class="sec__head rv">
-      <p class="eyebrow eyebrow--light"><i>04</i> How it runs</p>
-      <h2>How a collab comes together</h2>
-      <p>Same shape whether it's a gifted collab or a monthly retainer. Timing gets set per project, once I know what you're launching and when you need it live.</p>
-    </div>
-    <div class="steps rv">
-      <div class="step">
-        <div class="step__n">1</div>
-        <h3>You send the product</h3>
-        <p>Plus sizing notes, your affiliate link, and anything I need to say or avoid saying.</p>
-      </div>
-      <div class="step">
-        <div class="step__n">2</div>
-        <h3>I come back with concepts</h3>
-        <p>A few angles with the hooks written out. You pick one, or point me somewhere different.</p>
-      </div>
-      <div class="step">
-        <div class="step__n">3</div>
-        <h3>I film, edit, and post</h3>
-        <p>Vertical, captioned, and shoppable, scheduled around your launch.</p>
-      </div>
-      <div class="step">
-        <div class="step__n">4</div>
-        <h3>You get a recap</h3>
-        <p>Views, saves, clicks, and sales once the video has run, with what I'd change next time.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CONTACT ============ -->
-<section class="sec sec--dark" id="contact">
-  <div class="wrap contact">
-    <div class="contact__aside rv">
-      <p class="eyebrow eyebrow--dark"><i>05</i> Let's talk</p>
-      <h2>Tell me what you're launching next</h2>
-      <p>Fill this out and it lands straight in my inbox. I'll come back with video ideas and an honest read on whether my audience will buy it.</p>
-      <ul class="contact__list">
-        <li>Gifted collabs are open right now, so product and a commission rate is enough to start.</li>
-        <li>No agency in the middle. You're talking to the person who films it.</li>
-        <li>If your piece isn't right for my audience, I'll tell you instead of taking the deal.</li>
-      </ul>
-      <p class="contact__alt">
-        Prefer email? <a href="mailto:bycharleyt@gmail.com?subject=Collab%20with%20Charley">bycharleyt@gmail.com</a><br>
-        Or find me at <a href="https://www.tiktok.com/@charley_thompson07" target="_blank" rel="noopener">@charley_thompson07</a>
-      </p>
-    </div>
-
     <div class="rv">
-      <form class="form" id="form" novalidate>
-        <div class="form__grid">
-          <div class="field">
-            <label for="f-name">Your name <span>*</span></label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="f-brand">Brand <span>*</span></label>
-            <input id="f-brand" name="brand" type="text" autocomplete="organization" required>
-          </div>
-          <div class="field">
-            <label for="f-email">Email <span>*</span></label>
-            <input id="f-email" name="email" type="email" autocomplete="email" required>
-          </div>
-          <div class="field">
-            <label for="f-link">Website or TikTok Shop link</label>
-            <input id="f-link" name="link" type="text" inputmode="url" placeholder="yourbrand.com">
-          </div>
-          <div class="field field--full">
-            <label for="f-type">How you'd like to work together</label>
-            <select id="f-type" name="collab">
-              <option>Gifted collab, product plus commission</option>
-              <option>First video, paid intro rate</option>
-              <option>Monthly partner</option>
-              <option>Full partner</option>
-              <option>Not sure yet, let's talk</option>
-            </select>
-          </div>
-          <div class="field field--full">
-            <label for="f-msg">What are you launching? <span>*</span></label>
-            <textarea id="f-msg" name="message" required placeholder="The product, who it's for, and roughly when you'd want it live."></textarea>
-          </div>
+      <p class="eyebrow">A bit about me</p>
+      <h2>I only film things<br>I'd actually wear</h2>
+      <p class="lede" style="margin-top:18px">
+        My audience follows me for honest try-ons, so that's all I post. If a piece isn't right
+        for me I say so, which is exactly why the ones I do love tend to sell. Most of what I
+        shoot is wedding guest and occasion dresses, with a good amount of cozy basics and
+        everyday intimates mixed in.
+      </p>
+      <div class="facts">
+        <div class="fact">
+          <h3>Who watches</h3>
+          <p>US-based women, 18 to 30. Core 18 to 24. College, first jobs, event season.</p>
         </div>
-
-        <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-        <div class="form__foot">
-          <button class="btn btn--fill btn--block" type="submit" id="submit">Send it over</button>
-          <p class="form__msg" id="msg" role="status" aria-live="polite"></p>
-          <p class="form__fine">I read every message myself. No lists, no spam.</p>
+        <div class="fact">
+          <h3>What I shoot</h3>
+          <p>Wedding guest and occasion dresses, cozy basics, everyday intimates and layering.</p>
         </div>
-      </form>
+        <div class="fact">
+          <h3>Where it sells</h3>
+          <p>TikTok Shop affiliate, with the link in the video and pinned in the comments.</p>
+        </div>
+        <div class="fact">
+          <h3>How I film</h3>
+          <p>At home, natural light, unscripted. It looks like a friend showing you something.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ============ FOOTER ============ -->
+<!-- ============ NEXT ============ -->
+<section class="next">
+  <div class="wrap next__inner">
+    <div class="rv">
+      <h2>Want to send me something?</h2>
+      <p>
+        I take gifted collabs with a commission rate, and paid videos too. Rates and how
+        it all works are on one short page.
+      </p>
+    </div>
+    <div class="next__actions rv">
+      <a class="btn btn--fill" href="/work-with-me">See rates</a>
+      <a class="btn btn--ghost" href="/work-with-me#contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
 <footer class="foot">
   <div class="wrap foot__top">
     <div class="foot__brand">
       <div class="foot__mark">Charley <em>Thompson</em></div>
-      <p class="foot__blurb">Shoppable TikTok try-on content for womenswear brands selling to women 18 to 30.</p>
+      <p class="foot__blurb">TikTok try-on content for womenswear brands selling to women 18 to 30.</p>
     </div>
     <div>
-      <h4>Sections</h4>
+      <h4>Pages</h4>
       <ul>
-        <li><a href="#audience">Audience</a></li>
-        <li><a href="#work">Recent work</a></li>
-        <li><a href="#collab">Work with me</a></li>
-        <li><a href="#process">How it runs</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="/work-with-me">Rates</a></li>
+        <li><a href="/work-with-me#contact">Get in touch</a></li>
       </ul>
     </div>
     <div>
@@ -1066,236 +274,6 @@ h3{font-size:21px;line-height:1.26;font-variation-settings:"opsz" 24,"SOFT" 90}
   "knowsAbout":["user generated content","TikTok Shop","womenswear","influencer marketing"]
 }
 </script>
-
-<script>
-(function(){
-  'use strict';
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* ---------- year ---------- */
-  var yr = document.getElementById('yr');
-  if (yr) yr.textContent = new Date().getFullYear();
-
-  /* ---------- sticky nav + scroll progress ---------- */
-  var nav = document.getElementById('nav');
-  var bar = document.getElementById('bar');
-  function onScroll(){
-    var y = window.scrollY || document.documentElement.scrollTop;
-    if (nav) nav.classList.toggle('is-stuck', y > 24);
-    if (bar){
-      var h = document.documentElement.scrollHeight - window.innerHeight;
-      bar.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
-    }
-  }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  onScroll();
-
-  /* ---------- mobile sheet ---------- */
-  var burger = document.getElementById('burger');
-  var sheet = document.getElementById('sheet');
-  function closeSheet(){
-    if (!burger || !sheet) return;
-    burger.classList.remove('is-open');
-    sheet.classList.remove('is-open');
-    burger.setAttribute('aria-expanded','false');
-  }
-  if (burger && sheet){
-    burger.addEventListener('click', function(){
-      var open = sheet.classList.toggle('is-open');
-      burger.classList.toggle('is-open', open);
-      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-    sheet.addEventListener('click', function(e){ if (e.target.tagName === 'A') closeSheet(); });
-    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeSheet(); });
-  }
-
-  /* ---------- reveals ---------- */
-  var rv = document.querySelectorAll('.rv');
-  if (reduce || !('IntersectionObserver' in window)){
-    rv.forEach(function(el){ el.classList.add('is-in'); });
-  } else {
-    var io = new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if (e.isIntersecting){ e.target.classList.add('is-in'); io.unobserve(e.target); }
-      });
-    }, {threshold:.1, rootMargin:'0px 0px -7% 0px'});
-    rv.forEach(function(el){ io.observe(el); });
-  }
-
-  /* ---------- count-up numbers ---------- */
-  var nums = document.querySelectorAll('[data-count]');
-  function runCount(el){
-    var target = parseFloat(el.getAttribute('data-count'));
-    var suffix = el.getAttribute('data-suffix') || '';
-    var dec = (String(target).split('.')[1] || '').length;
-    var t0 = null, dur = 1300;
-    function frame(t){
-      if (t0 === null) t0 = t;
-      var p = Math.min((t - t0) / dur, 1);
-      var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = (target * eased).toFixed(dec) + suffix;
-      if (p < 1) requestAnimationFrame(frame);
-      else el.textContent = target.toFixed(dec) + suffix;
-    }
-    requestAnimationFrame(frame);
-  }
-  if (!reduce && 'IntersectionObserver' in window){
-    var nio = new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if (e.isIntersecting){ runCount(e.target); nio.unobserve(e.target); }
-      });
-    }, {threshold:.6});
-    nums.forEach(function(el){ nio.observe(el); });
-  }
-
-  /* ---------- marquee: duplicate the row so the loop is seamless ---------- */
-  var marq = document.getElementById('marq');
-  if (marq && marq.firstElementChild){
-    marq.appendChild(marq.firstElementChild.cloneNode(true));
-  }
-
-  /* ---------- lazy TikTok embeds: inject only as they come into range ---------- */
-  var frames = document.querySelectorAll('.vid__frame[data-tt]');
-  function mount(frame){
-    if (frame.dataset.mounted) return;
-    frame.dataset.mounted = '1';
-    var id = frame.getAttribute('data-tt');
-    var f = document.createElement('iframe');
-    f.src = 'https://www.tiktok.com/embed/v2/' + id;
-    f.setAttribute('allow','encrypted-media; fullscreen');
-    f.setAttribute('loading','lazy');
-    f.setAttribute('title','TikTok try-on video');
-    frame.appendChild(f);
-
-    // If TikTok is blocked or slow, swap the spinner for a link so the card
-    // never sits there spinning forever.
-    var loaded = false;
-    f.addEventListener('load', function(){ loaded = true; });
-    setTimeout(function(){
-      if (loaded) return;
-      var slot = frame.querySelector('.vid__load');
-      if (!slot) return;
-      slot.classList.add('is-fallback');
-      slot.innerHTML = '<a href="https://www.tiktok.com/@charley_thompson07/video/' + id +
-                       '" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>';
-    }, 8000);
-  }
-  if ('IntersectionObserver' in window){
-    var fio = new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if (e.isIntersecting){ mount(e.target); fio.unobserve(e.target); }
-      });
-    }, {rootMargin:'500px 0px'});
-    frames.forEach(function(el){ fio.observe(el); });
-  } else {
-    frames.forEach(mount);
-  }
-
-  /* ---------- contact form ---------- */
-  var form = document.getElementById('form');
-  var btn = document.getElementById('submit');
-  var msg = document.getElementById('msg');
-  var MAILTO = 'mailto:bycharleyt@gmail.com?subject=Collab%20with%20Charley';
-
-  function say(kind, html){
-    if (!msg) return;
-    msg.className = 'form__msg is-on ' + kind;
-    msg.innerHTML = html;
-  }
-
-  if (form){
-    form.addEventListener('submit', function(e){
-      e.preventDefault();
-      var data = Object.fromEntries(new FormData(form).entries());
-
-      if (!data.name || !data.brand || !data.email || !data.message){
-        say('err','Please fill in your name, brand, email, and what you’re launching.');
-        return;
-      }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(data.email)){
-        say('err','That email address doesn’t look right. Mind checking it?');
-        return;
-      }
-
-      btn.disabled = true;
-      btn.textContent = 'Sending…';
-      if (msg) msg.className = 'form__msg';
-
-      fetch('/api/contact', {
-        method:'POST',
-        headers:{'Content-Type':'application/json'},
-        body: JSON.stringify(data)
-      })
-      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok, body:j}; }); })
-      .then(function(res){
-        if (!res.ok || !res.body.ok) throw new Error(res.body && res.body.error || 'Send failed');
-        form.reset();
-        say('ok','Got it, thank you. I’ll come back to you at that email with some ideas.');
-      })
-      .catch(function(){
-        say('err','Something went wrong sending that. Email me directly at <a href="' + MAILTO + '">bycharleyt@gmail.com</a> and I’ll pick it up from there.');
-      })
-      .finally(function(){
-        btn.disabled = false;
-        btn.textContent = 'Send it over';
-      });
-    });
-  }
-
-  /* ---------- hero comment stream ---------- */
-  var comments = [
-    {n:'maddie.k', t:'link?'},
-    {n:'jules',    t:'ok the fit on you though'},
-    {n:'sam.rose', t:'what size are you wearing'},
-    {n:'bri',      t:'just ordered, thank you'},
-    {n:'katiee',   t:'is this still in stock'}
-  ];
-  var tints = ['#EBD3CA','#F4E3DC','#E3C0B8','#F0D8CF','#D9BAB2'];
-  var host = document.getElementById('stream');
-  if (!host) return;
-
-  var nodes = comments.map(function(c, i){
-    var row = document.createElement('div');
-    row.className = 'cmt';
-    var av = document.createElement('span');
-    av.className = 'cmt__av';
-    av.style.background = tints[i % tints.length];
-    av.textContent = c.n.charAt(0).toUpperCase();
-    av.setAttribute('aria-hidden','true');
-    var tx = document.createElement('span');
-    tx.className = 'cmt__tx';
-    var b = document.createElement('b');
-    b.textContent = c.n;
-    tx.appendChild(b);
-    tx.appendChild(document.createTextNode(c.t));
-    row.appendChild(av); row.appendChild(tx);
-    host.appendChild(row);
-    return row;
-  });
-
-  if (reduce){ nodes.forEach(function(n){ n.classList.add('is-in'); }); return; }
-
-  var i = 0, timer, start;
-  function tick(){
-    if (i < nodes.length){
-      nodes[i].classList.add('is-in');
-      i++;
-      timer = setTimeout(tick, 1100);
-    } else {
-      timer = setTimeout(function(){
-        nodes.forEach(function(n){ n.classList.remove('is-in'); });
-        i = 0;
-        timer = setTimeout(tick, 700);
-      }, 4200);
-    }
-  }
-  start = setTimeout(tick, 900);
-
-  document.addEventListener('visibilitychange', function(){
-    if (document.hidden){ clearTimeout(timer); clearTimeout(start); }
-    else if (i === 0){ timer = setTimeout(tick, 600); }
-  });
-})();
-</script>
+<script src="/js/site.js" defer></script>
 </body>
 </html>

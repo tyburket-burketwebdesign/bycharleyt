@@ -1,14 +1,20 @@
 # bycharleyt.com
 
-Single-page creator site for Charley Thompson. Static HTML with one serverless
-function that emails the contact form. No build step, no framework, no dependencies.
+Creator site for Charley Thompson. Two static pages and one serverless function
+that emails the contact form. No build step, no framework, no dependencies.
 
 ```
-index.html        the whole site
+index.html        home — portfolio: hero, the six videos, about, link to rates
+work-with-me.html rates page — gifted collab, tiers, process, contact form
+css/site.css      shared stylesheet for both pages
+js/site.js        shared behaviour (nav, reveals, lazy embeds, form)
 api/contact.js    POST endpoint that emails the form via Resend
 img/              local copies of the photos (see img/README.md)
 vercel.json       clean URLs, caching, security headers
 ```
+
+`cleanUrls` is on, so `work-with-me.html` is served at `/work-with-me`. Link to it
+without the extension.
 
 ## Deploying
 
@@ -61,17 +67,19 @@ most of it. If spam ever becomes a real problem, Cloudflare Turnstile is the nex
 npx vercel dev
 ```
 
-Or just open `index.html` in a browser. The page renders fine, but the form will
-fail since there's no function running; that's expected.
+`vercel dev` is the right way to preview, because the pages reference `/css/site.css`
+and `/js/site.js` as absolute paths. Opening the file directly from disk will load the
+page without styles.
 
 ## Editing the content
 
-Everything lives in `index.html`. The things most likely to change:
-
-- **TikTok metrics** are hardcoded in the `.vid` cards and the `.roll` strip.
-  They were pulled from TikTok on 9 Dec 2026 and don't self-update.
-- **Rates** are in the `.tiers` block.
+- **TikTok metrics** are hardcoded in the `.vid` cards and the `.roll` strip in
+  `index.html`, plus the `.ticker` strip under the hero. Pulled from TikTok on
+  9 Dec 2026; they don't self-update.
 - **Videos** are set by the `data-tt` attribute on each `.vid__frame`, which takes
-  the numeric ID from the end of a TikTok URL. Swap the ID, swap the video.
-- **Email address** appears in the contact section, the footer, the JSON-LD block,
-  and the `MAILTO` constant in the script.
+  the numeric ID from the end of a TikTok URL. Swap the ID, swap the video. The
+  card's caption, tag and numbers are plain text right below it.
+- **Rates** live in the `.tiers` block in `work-with-me.html`.
+- **Email address** appears in both pages' contact areas and footers, the JSON-LD
+  block in `index.html`, and the `MAILTO` constant in `js/site.js`.
+- **Colors and type** are CSS custom properties at the top of `css/site.css`.
