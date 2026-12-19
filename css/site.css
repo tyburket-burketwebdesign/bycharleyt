@@ -179,6 +179,13 @@ h3{font-size:20px;line-height:1.27;font-variation-settings:"opsz" 24,"SOFT" 90}
   border:9px solid var(--porcelain);box-shadow:var(--shadow-lg);background:var(--blush-2);
 }
 .hero__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 32%}
+.hero__photo{background:linear-gradient(168deg,var(--blush) 0%,var(--blush-2) 60%,#DEC1B7 100%)}
+.hero__photo.is-noimg img,.about__img.is-noimg img{display:none}
+.hero__photo.is-noimg::after,.about__img.is-noimg::after{
+  content:"@charley_thompson07";position:absolute;left:0;right:0;bottom:30px;text-align:center;
+  font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--rose-ink);opacity:.45;
+}
+.about__img{background:linear-gradient(168deg,var(--blush) 0%,var(--blush-2) 100%)}
 
 /* quiet stat strip */
 .ticker{position:relative;z-index:1;border-top:1px solid var(--line);background:var(--porcelain)}
@@ -198,19 +205,48 @@ h3{font-size:20px;line-height:1.27;font-variation-settings:"opsz" 24,"SOFT" 90}
   background:var(--porcelain);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
   display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s;
 }
-.vid__frame{position:relative;aspect-ratio:9/16;background:linear-gradient(160deg,var(--blush) 0%,var(--blush-2) 100%);border-bottom:1px solid var(--line)}
-.vid__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
-.vid__load{
-  position:absolute;inset:0;display:grid;place-content:center;gap:11px;justify-items:center;
-  color:var(--rose-ink);font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+/* Cover art first; the TikTok iframe is injected only on click. That keeps
+   six third-party embeds (and their JS) off the initial page load entirely. */
+.vid__cover{
+  display:block;position:relative;width:100%;aspect-ratio:9/16;
+  padding:0;margin:0;border:0;border-bottom:1px solid var(--line);
+  background:linear-gradient(165deg,var(--blush) 0%,var(--blush-2) 55%,#DEC1B7 100%);
+  cursor:pointer;overflow:hidden;
 }
-.vid__load::before{
-  content:"";width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(158,90,82,.3);
-  border-top-color:var(--rose-ink);animation:spin 1s linear infinite;
+.vid__cover img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transition:transform .65s var(--ease);
 }
-@keyframes spin{to{transform:rotate(360deg)}}
-.vid__load.is-fallback::before{display:none}
-.vid__load.is-fallback a{color:var(--rose-ink);text-decoration:none;border-bottom:1px solid rgba(158,90,82,.4);padding-bottom:3px}
+.vid__cover.is-noimg img{display:none}
+.vid__cover iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.vid__cover::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to top,rgba(37,23,20,.42) 0%,rgba(37,23,20,.04) 44%,rgba(37,23,20,.1) 100%);
+  transition:opacity .3s;
+}
+.vid__play{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:58px;height:58px;border-radius:50%;pointer-events:none;
+  background:rgba(253,250,247,.93);display:grid;place-items:center;
+  box-shadow:0 12px 30px -12px rgba(37,23,20,.65);
+  transition:transform .3s var(--ease),background .3s;
+}
+.vid__play::before{
+  content:"";width:0;height:0;margin-left:4px;
+  border-left:17px solid var(--rose-ink);
+  border-top:11px solid transparent;border-bottom:11px solid transparent;
+}
+.vid__dur{
+  position:absolute;right:11px;bottom:11px;pointer-events:none;
+  background:rgba(37,23,20,.62);color:#fff;border-radius:999px;padding:3px 9px;
+  font-size:10.5px;font-weight:600;letter-spacing:.05em;font-variant-numeric:tabular-nums;
+}
+.vid__cover.is-playing::after,
+.vid__cover.is-playing .vid__play,
+.vid__cover.is-playing .vid__dur{opacity:0;visibility:hidden}
+.vid__cover.is-noimg .vid__dur{display:none}
+.vid__cover.is-noimg::after{background:linear-gradient(to top,rgba(201,139,130,.14) 0%,rgba(201,139,130,0) 50%)}
+.vid__cover.is-noimg{background:linear-gradient(168deg,#FBF0EB 0%,var(--blush) 55%,var(--blush-2) 100%)}
 .vid__body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
 .vid__tag{
   align-self:flex-start;margin:0 0 10px;background:var(--blush-2);border-radius:999px;padding:5px 12px;
@@ -396,6 +432,8 @@ h3{font-size:20px;line-height:1.27;font-variation-settings:"opsz" 24,"SOFT" 90}
   .btn--ghost:hover{background:var(--porcelain);border-color:var(--rose-ink);transform:translateY(-2px)}
   .btn--cream:hover{background:#fff;transform:translateY(-2px)}
   .vid:hover{transform:translateY(-5px);border-color:rgba(201,139,130,.65);box-shadow:var(--shadow)}
+  .vid:hover .vid__cover img{transform:scale(1.045)}
+  .vid:hover .vid__play{transform:translate(-50%,-50%) scale(1.09);background:#fff}
   .vid__link:hover{color:var(--cocoa)}
   .fact:hover{transform:translateY(-3px);border-color:rgba(201,139,130,.65);box-shadow:var(--shadow)}
   .about__img:hover img{transform:scale(1.045)}
