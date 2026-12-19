@@ -34,7 +34,7 @@ Free tier covers 3,000 emails a month, far more than this will ever use.
    | Name | Value |
    |---|---|
    | `RESEND_API_KEY` | the key from Resend |
-   | `CONTACT_TO` | `bycharleyt@gmail.com` |
+   | `CONTACT_TO` | `charleytbusiness@gmail.com` |
    | `CONTACT_FROM` | `Charley Site <onboarding@resend.dev>` |
 
 3. Redeploy so the variables take effect.
