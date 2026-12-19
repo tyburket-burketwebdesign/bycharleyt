@@ -119,8 +119,7 @@
      by hand, so keep those in step. */
   var RATES = {
     base:  { edited: 150, raw: 90 },
-    usage: { organic: 0, ads: 50, buyout: 125 },
-    addon: { hooks: 35, rawtoo: 40, exclusive: 300 },
+    addon: { rawtoo: 40 },
     rushPct: 0.25,
     volume: [ {min:8, off:0.20}, {min:5, off:0.15}, {min:3, off:0.10} ]
   };
@@ -153,7 +152,6 @@
   function quote() {
     var n = parseInt(elVideos.value, 10);
     var delivery = pick('delivery');
-    var usage = pick('usage');
     var on = addons();
 
     var baseEach = RATES.base[delivery];
@@ -162,31 +160,19 @@
     var tier = RATES.volume.filter(function (t) { return n >= t.min; })[0];
     var discount = tier ? base * tier.off : 0;
 
-    var usageEach = RATES.usage[usage];
-    var usageTotal = usageEach * n;
-
-    var hooks = on.indexOf('hooks') > -1 ? RATES.addon.hooks * n : 0;
+    // raw clips are only an add-on when the base buy is an edit
     var rawtoo = (on.indexOf('rawtoo') > -1 && delivery === 'edited') ? RATES.addon.rawtoo * n : 0;
-    var exclusive = on.indexOf('exclusive') > -1 ? RATES.addon.exclusive : 0;
 
-    var subtotal = base - discount + usageTotal + hooks + rawtoo;
+    var subtotal = base - discount + rawtoo;
     var rush = on.indexOf('rush') > -1 ? subtotal * RATES.rushPct : 0;
-    var total = subtotal + rush + exclusive;
 
     return {
-      n: n, delivery: delivery, usage: usage, on: on,
+      n: n, delivery: delivery, on: on,
       baseEach: baseEach, base: base, discount: discount, tier: tier,
-      usageEach: usageEach, usageTotal: usageTotal,
-      hooks: hooks, rawtoo: rawtoo, rush: rush, exclusive: exclusive,
-      total: total
+      rawtoo: rawtoo, rush: rush,
+      total: subtotal + rush
     };
   }
-
-  var USAGE_LABEL = {
-    organic: 'Organic social use',
-    ads: 'Paid ads use, 90 days',
-    buyout: 'Full buyout, 12 months'
-  };
 
   function render() {
     var q = quote();
@@ -204,13 +190,8 @@
         '&minus;' + money(q.discount), true
       ]);
     }
-    if (q.usageTotal) {
-      rows.push([USAGE_LABEL[q.usage] + ' &times; ' + q.n, money(q.usageTotal), false]);
-    }
-    if (q.hooks)     rows.push(['Extra hook variations &times; ' + q.n, money(q.hooks), false]);
-    if (q.rawtoo)    rows.push(['Raw files alongside the edit &times; ' + q.n, money(q.rawtoo), false]);
-    if (q.rush)      rows.push(['Rush turnaround, 48 hours', money(q.rush), false]);
-    if (q.exclusive) rows.push(['Category exclusivity, 90 days', money(q.exclusive), false]);
+    if (q.rawtoo) rows.push(['Raw clips alongside the edit &times; ' + q.n, money(q.rawtoo), false]);
+    if (q.rush)   rows.push(['Rush turnaround, 48 hours', money(q.rush), false]);
 
     elLines.innerHTML = rows.map(function (r) {
       return '<li' + (r[2] ? ' class="is-off"' : '') + '><span>' + r[0] + '</span><b>' + r[1] + '</b></li>';
@@ -235,7 +216,7 @@
     // a preset stays lit only while the controls still match it
     [].slice.call(calcRoot.querySelectorAll('.preset')).forEach(function (b) {
       var p = PRESETS[b.getAttribute('data-preset')];
-      var same = p && p.videos === q.n && p.delivery === q.delivery && p.usage === q.usage &&
+      var same = p && p.videos === q.n && p.delivery === q.delivery &&
                  p.addons.slice().sort().join() === q.on.slice().sort().join();
       b.classList.toggle('is-on', !!same);
     });
@@ -244,9 +225,9 @@
   }
 
   var PRESETS = {
-    test:     { videos: 1, delivery: 'edited', usage: 'organic', addons: [] },
-    starter:  { videos: 3, delivery: 'edited', usage: 'organic', addons: [] },
-    campaign: { videos: 5, delivery: 'edited', usage: 'ads', addons: ['rawtoo'] }
+    test:    { videos: 1, delivery: 'edited', addons: [] },
+    starter: { videos: 3, delivery: 'edited', addons: [] },
+    full:    { videos: 6, delivery: 'edited', addons: ['rawtoo'] }
   };
 
   function applyPreset(key) {
@@ -254,7 +235,6 @@
     if (!p) return;
     elVideos.value = p.videos;
     calcRoot.querySelector('input[name="delivery"][value="' + p.delivery + '"]').checked = true;
-    calcRoot.querySelector('input[name="usage"][value="' + p.usage + '"]').checked = true;
     [].slice.call(calcRoot.querySelectorAll('input[name="addon"]')).forEach(function (i) {
       i.checked = p.addons.indexOf(i.value) > -1;
     });
@@ -273,13 +253,10 @@
     elSend.addEventListener('click', function () {
       var q = quote();
       var bits = [
-        q.n + ' ' + (q.delivery === 'edited' ? 'edited video' : 'raw footage') + (q.n > 1 ? 's' : ''),
-        USAGE_LABEL[q.usage].toLowerCase()
+        q.n + ' ' + (q.delivery === 'edited' ? 'edited video' + (q.n > 1 ? 's' : '') : 'raw footage clips')
       ];
-      if (q.hooks)     bits.push('extra hook variations');
-      if (q.rawtoo)    bits.push('raw files alongside the edit');
-      if (q.rush)      bits.push('48 hour turnaround');
-      if (q.exclusive) bits.push('category exclusivity for 90 days');
+      if (q.rawtoo) bits.push('raw clips alongside the edit');
+      if (q.rush)   bits.push('48 hour turnaround');
 
       var msg = document.getElementById('f-msg');
       var sel = document.getElementById('f-type');
