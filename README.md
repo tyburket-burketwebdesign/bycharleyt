@@ -76,10 +76,27 @@ page without styles.
 - **TikTok metrics** are hardcoded in the `.vid` cards and the `.roll` strip in
   `index.html`, plus the `.ticker` strip under the hero. Pulled from TikTok on
   9 Dec 2026; they don't self-update.
-- **Videos** are set by the `data-tt` attribute on each `.vid__frame`, which takes
-  the numeric ID from the end of a TikTok URL. Swap the ID, swap the video. The
-  card's caption, tag and numbers are plain text right below it.
+- **Videos** are set by the `data-tt` attribute on each `.vid__cover`, which takes
+  the numeric ID from the end of a TikTok URL. Swap the ID, swap the video, and
+  swap the matching cover image in `img/covers/`.
+- **Images** all live in `img/`. See `img/README.md` for filenames and sizes.
 - **Rates** live in the `.tiers` block in `work-with-me.html`.
 - **Email address** appears in both pages' contact areas and footers, the JSON-LD
   block in `index.html`, and the `MAILTO` constant in `js/site.js`.
 - **Colors and type** are CSS custom properties at the top of `css/site.css`.
+
+## Performance
+
+The page loads no third-party frames. Video cards show a static cover image and
+only create the TikTok iframe when someone clicks play, which is what keeps the
+page fast — six embeds on load was pulling TikTok's whole player bundle six times.
+
+Other things that matter if you edit it:
+
+- Every image has explicit `width`/`height` so nothing shifts as they load.
+- The hero photo is `fetchpriority="high"`. All six video covers load eagerly,
+  since the grid is the point of the page; only the About photo is lazy. Keep the
+  covers small (see `img/README.md`) and six of them is a cheap load.
+- The Google Fonts request asks only for weights 400 to 600, not the full
+  300 to 900 range. Widening it costs real download size.
+- A missing image doesn't break the layout; it falls back to a styled panel.
