@@ -507,6 +507,56 @@ h3{font-size:20px;line-height:1.27;font-variation-settings:"opsz" 24,"SOFT" 90}
 }
 
 
+/* ---------- rates page on light: controls in white, quote card as the one
+   strong block of colour, so the page reads airy instead of heavy ---------- */
+.buy__note{
+  margin:0 0 18px;padding:12px 14px;border-radius:var(--r-sm);
+  background:rgba(158,90,82,.08);border:1px solid rgba(158,90,82,.18);
+  font-size:13.5px;line-height:1.5;color:var(--rose-ink);
+}
+.fineprint--light{color:var(--ink-muted)}
+
+.presets--light .preset{background:var(--porcelain);border-color:var(--line);color:var(--cocoa)}
+.presets--light .preset.is-on{background:var(--blush);border-color:var(--rose)}
+.presets--light .preset__desc{color:var(--ink-muted)}
+
+.calc--light .ctl{background:var(--porcelain);border-color:var(--line);box-shadow:0 2px 10px -6px rgba(58,38,34,.25)}
+.calc--light .ctl__label{color:var(--rose-ink)}
+.calc--light .ctl__val{color:var(--cocoa)}
+.calc--light .ctl__note{color:var(--ink-muted)}
+.calc--light .range{background:rgba(58,38,34,.14)}
+.calc--light .range::-webkit-slider-thumb{border-color:var(--porcelain)}
+.calc--light .range::-moz-range-thumb{border-color:var(--porcelain)}
+.calc--light .range__ends{color:var(--ink-muted)}
+.calc--light .opt{border-top-color:var(--line)}
+.calc--light .opt__body{color:var(--ink-muted)}
+.calc--light .opt__body b{color:var(--cocoa)}
+.calc--light .opt__body em{color:var(--rose-ink)}
+
+.calc--light .calc__sticky{
+  background:var(--rose-ink);color:#FDFAF7;
+  box-shadow:0 28px 60px -28px rgba(158,90,82,.65);
+}
+.calc--light .calc__eyebrow{color:rgba(253,250,247,.72)}
+.calc--light .calc__lines li span{color:rgba(253,250,247,.78)}
+.calc--light .calc__lines li b{color:#fff}
+.calc--light .calc__lines li.is-off span,
+.calc--light .calc__lines li.is-off b{color:var(--blush-2)}
+.calc--light .calc__total{border-top-color:rgba(253,250,247,.28)}
+.calc--light .calc__total span{color:rgba(253,250,247,.72)}
+.calc--light .calc__total b{color:#fff}
+.calc--light .calc__per{color:rgba(253,250,247,.75)}
+.calc--light .calc__fine{color:rgba(253,250,247,.62)}
+.calc--light .btn{background:var(--porcelain);color:var(--rose-ink)}
+
+.contact--light .contact__aside p{color:var(--ink-muted)}
+.contact--light .contact__list li{color:var(--cocoa)}
+.contact--light .contact__list li::before{color:var(--rose-ink)}
+.contact--light .contact__alt{border-top-color:var(--line);color:var(--ink-muted)}
+.contact--light .contact__alt a{color:var(--rose-ink);border-bottom-color:rgba(158,90,82,.35)}
+.contact--light .form{border:1px solid var(--line)}
+
+
 /* ---------- link + visited (beats host a:visited rules) ---------- */
 .nav__mark:link,.nav__mark:visited{color:var(--cocoa)}
 .nav__mark:link em,.nav__mark:visited em{color:var(--rose-ink)}
@@ -543,6 +593,10 @@ h3{font-size:20px;line-height:1.27;font-variation-settings:"opsz" 24,"SOFT" 90}
   .buy__card:hover{transform:translateY(-4px);border-color:rgba(201,139,130,.7);box-shadow:var(--shadow)}
   .preset:hover{border-color:rgba(201,139,130,.6);transform:translateY(-2px)}
   .opt:hover .opt__body b{color:var(--rose)}
+  .calc--light .opt:hover .opt__body b{color:var(--rose-ink)}
+  .calc--light .btn:hover{background:#fff;transform:translateY(-2px)}
+  .presets--light .preset:hover{border-color:var(--rose);background:var(--cream)}
+  .contact--light .contact__alt a:hover{color:var(--cocoa)}
   .foot a:hover{color:var(--rose)}
   .sheet a:hover{color:var(--rose-ink)}
   .contact__alt a:hover{color:var(--on-dark)}
