@@ -284,7 +284,7 @@
   if (!form) return;   // nothing follows this block
   var btn = document.getElementById('submit');
   var msg = document.getElementById('msg');
-  var MAILTO = 'mailto:bycharleyt@gmail.com?subject=Collab%20with%20Charley';
+  var MAILTO = 'mailto:charleytbusiness@gmail.com?subject=Collab%20with%20Charley';
 
   function say(kind, html) {
     if (!msg) return;
@@ -297,11 +297,11 @@
     var data = Object.fromEntries(new FormData(form).entries());
 
     if (!data.name || !data.brand || !data.email || !data.message) {
-      say('err', 'Please fill in your name, brand, email, and what you’re launching.');
+      say('err', 'I need your name, brand, email, and what you’re launching.');
       return;
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(data.email)) {
-      say('err', 'That email address doesn’t look right. Mind checking it?');
+      say('err', 'That email doesn’t look quite right, mind checking it?');
       return;
     }
 
@@ -318,11 +318,11 @@
       .then(function (res) {
         if (!res.ok || !res.body.ok) throw new Error('Send failed');
         form.reset();
-        say('ok', 'Got it, thank you. I’ll come back to you at that email with some ideas.');
+        say('ok', 'Got it, thanks. I’ll reply to that address with some ideas.');
       })
       .catch(function () {
-        say('err', 'Something went wrong sending that. Email me directly at <a href="' + MAILTO +
-          '">bycharleyt@gmail.com</a> and I’ll pick it up from there.');
+        say('err', 'That didn’t send. Email me at <a href="' + MAILTO +
+          '">charleytbusiness@gmail.com</a> instead and I’ll pick it up there.');
       })
       .finally(function () {
         btn.disabled = false;
