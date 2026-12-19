@@ -73,44 +73,44 @@
     nums.forEach(function (el) { nio.observe(el); });
   }
 
-  /* ---------- lazy TikTok embeds ---------- */
-  var frames = document.querySelectorAll('.vid__frame[data-tt]');
-  function mount(frame) {
-    if (frame.dataset.mounted) return;
-    frame.dataset.mounted = '1';
-    var id = frame.getAttribute('data-tt');
-    var f = document.createElement('iframe');
-    f.src = 'https://www.tiktok.com/embed/v2/' + id;
-    f.setAttribute('allow', 'encrypted-media; fullscreen');
-    f.setAttribute('loading', 'lazy');
-    f.setAttribute('title', 'TikTok try-on video');
-    frame.appendChild(f);
+  /* ---------- missing images degrade to a styled panel ---------- */
+  function flagMissing(img) {
+    var host = img.closest('.vid__cover, .hero__photo, .about__img');
+    if (host) host.classList.add('is-noimg');
+  }
+  document.querySelectorAll('.vid__cover img, .hero__photo img, .about__img img').forEach(function (img) {
+    if (img.complete && img.naturalWidth === 0) flagMissing(img);
+    img.addEventListener('error', function () { flagMissing(img); });
+  });
 
-    // If TikTok is slow or blocked, swap the spinner for a link rather than
-    // leaving the card spinning.
-    var loaded = false;
-    f.addEventListener('load', function () { loaded = true; });
-    setTimeout(function () {
-      if (loaded) return;
-      var slot = frame.querySelector('.vid__load');
-      if (!slot) return;
-      slot.classList.add('is-fallback');
-      slot.innerHTML = '<a href="https://www.tiktok.com/@charley_thompson07/video/' + id +
-        '" target="_blank" rel="noopener">Watch on TikTok &#8599;</a>';
-    }, 8000);
-  }
-  if (frames.length) {
-    if ('IntersectionObserver' in window) {
-      var fio = new IntersectionObserver(function (es) {
-        es.forEach(function (e) {
-          if (e.isIntersecting) { mount(e.target); fio.unobserve(e.target); }
-        });
-      }, { rootMargin: '500px 0px' });
-      frames.forEach(function (el) { fio.observe(el); });
-    } else {
-      frames.forEach(mount);
-    }
-  }
+  /* ---------- click to play ----------
+     The TikTok iframe is created only when someone clicks a cover. Six embeds
+     on load was the whole reason the page felt slow. */
+  document.querySelectorAll('.vid__cover[data-tt]').forEach(function (cover) {
+    cover.addEventListener('click', function () {
+      if (cover.dataset.playing) return;
+      cover.dataset.playing = '1';
+      cover.classList.add('is-playing');
+
+      var f = document.createElement('iframe');
+      f.src = 'https://www.tiktok.com/embed/v2/' + cover.getAttribute('data-tt') + '?autoplay=1';
+      f.setAttribute('allow', 'autoplay; encrypted-media; fullscreen');
+      f.setAttribute('title', cover.getAttribute('aria-label') || 'TikTok video');
+      cover.appendChild(f);
+
+      // If the embed can't load, send them to TikTok rather than leaving a blank card.
+      var ok = false;
+      f.addEventListener('load', function () { ok = true; });
+      setTimeout(function () {
+        if (ok) return;
+        window.open('https://www.tiktok.com/@charley_thompson07/video/' +
+          cover.getAttribute('data-tt'), '_blank', 'noopener');
+        cover.classList.remove('is-playing');
+        cover.removeChild(f);
+        delete cover.dataset.playing;
+      }, 9000);
+    });
+  });
 
   /* ---------- contact form ---------- */
   var form = document.getElementById('form');
