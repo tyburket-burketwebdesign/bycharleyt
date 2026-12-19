@@ -85,6 +85,11 @@ page without styles.
   block in `index.html`, and the `MAILTO` constant in `js/site.js`.
 - **Colors and type** are CSS custom properties at the top of `css/site.css`.
 
+**If you change `css/site.css` or `js/site.js`, bump the `?v=` number** on the
+`<link>` and `<script>` tags in both HTML files. Those files are cached for an
+hour, so without a new version string returning visitors get the new HTML with
+the old CSS, and the page renders broken until their cache expires.
+
 ## Performance
 
 The page loads no third-party frames. Video cards show a static cover image and
