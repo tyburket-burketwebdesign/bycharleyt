@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/site.css?v=3">
+<link rel="stylesheet" href="/css/site.css?v=4">
 </head>
 <body>
 
@@ -47,8 +47,8 @@
     <h1>You send the product.<br>I send back the videos.</h1>
     <p>
       I shoot UGC for womenswear brands. You cover the product, I film it, and you get the
-      video files to run on your own channels. Nothing is posted to my page, so you control
-      how and where it runs. Priced per video, raw or edited, with everything else as an add-on.
+      video files to use however you like. Nothing is posted to my page. Priced per video,
+      raw or edited, with no usage limits and nothing to negotiate afterwards.
     </p>
   </div>
 </header>
@@ -70,7 +70,7 @@
           <li>Several angles and takes of the product</li>
           <li>Vertical 9:16, natural light, clean audio</li>
           <li>Delivered as downloadable files</li>
-          <li>Organic social usage included</li>
+          <li>Yours to use anywhere, with no time limit</li>
         </ul>
         <p class="buy__foot">Best if you have an in-house editor or a set house style.</p>
       </article>
@@ -80,42 +80,43 @@
         <div class="buy__price">$150<small>/video</small></div>
         <p class="buy__sub">Ready to upload the day you get it</p>
         <ul class="checks">
-          <li>Everything in raw footage, plus the edit</li>
           <li>Cut to length with a scroll-stopping hook</li>
           <li>On-screen captions and trending-style text</li>
           <li>Music or voiceover, whichever suits the piece</li>
           <li>One round of revisions included</li>
+          <li>Yours to use anywhere, with no time limit</li>
         </ul>
+        <p class="buy__note">You get the finished file only. If you want the raw clips as well, add them on below.</p>
         <p class="buy__foot">The usual choice. You get a file you can upload as it is.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section class="sec sec--dark" id="calculator">
+<section class="sec sec--porcelain" id="calculator">
   <div class="wrap">
     <div class="sec__head rv">
-      <p class="eyebrow eyebrow--dark">Build a quote</p>
+      <p class="eyebrow">Build a quote</p>
       <h2>Work out your rate</h2>
       <p>Set what you need and the total updates as you go. No call required to find out what it costs.</p>
     </div>
 
-    <div class="presets rv" role="group" aria-label="Quick start options">
+    <div class="presets presets--light rv" role="group" aria-label="Quick start options">
       <button type="button" class="preset" data-preset="test">
         <span class="preset__name">Try one</span>
-        <span class="preset__desc">1 edited video, organic use</span>
+        <span class="preset__desc">A single edited video</span>
       </button>
       <button type="button" class="preset" data-preset="starter">
         <span class="preset__name">Starter batch</span>
-        <span class="preset__desc">3 edited videos, organic use</span>
+        <span class="preset__desc">3 edited videos</span>
       </button>
-      <button type="button" class="preset" data-preset="campaign">
-        <span class="preset__name">Ad campaign</span>
-        <span class="preset__desc">5 edited, paid ads, raw files too</span>
+      <button type="button" class="preset" data-preset="full">
+        <span class="preset__name">Full batch</span>
+        <span class="preset__desc">6 edited videos plus the raw clips</span>
       </button>
     </div>
 
-    <div class="calc rv">
+    <div class="calc calc--light rv">
       <div class="calc__controls">
 
         <div class="ctl">
@@ -141,38 +142,14 @@
         </fieldset>
 
         <fieldset class="ctl">
-          <legend class="ctl__label">Where it runs</legend>
-          <label class="opt">
-            <input type="radio" name="usage" value="organic" checked>
-            <span class="opt__body"><b>Organic social</b> Your own feed and stories<em>Included</em></span>
-          </label>
-          <label class="opt">
-            <input type="radio" name="usage" value="ads">
-            <span class="opt__body"><b>Paid ads, 90 days</b> Spark Ads, Meta, anywhere you buy media<em>+$50 each</em></span>
-          </label>
-          <label class="opt">
-            <input type="radio" name="usage" value="buyout">
-            <span class="opt__body"><b>Full buyout, 12 months</b> Any channel, site and email included<em>+$125 each</em></span>
-          </label>
-        </fieldset>
-
-        <fieldset class="ctl">
           <legend class="ctl__label">Add-ons</legend>
           <label class="opt">
-            <input type="checkbox" name="addon" value="hooks">
-            <span class="opt__body"><b>Extra hook variations</b> Two more openings per video to test against<em>+$35 each</em></span>
-          </label>
-          <label class="opt">
             <input type="checkbox" name="addon" value="rawtoo">
-            <span class="opt__body"><b>Raw files alongside the edit</b> Keep the clips for future cuts<em>+$40 each</em></span>
+            <span class="opt__body"><b>Raw clips alongside the edit</b> Keep the footage for future cuts and ads<em>+$40 each</em></span>
           </label>
           <label class="opt">
             <input type="checkbox" name="addon" value="rush">
             <span class="opt__body"><b>Rush turnaround</b> Delivered within 48 hours of the product arriving<em>+25%</em></span>
-          </label>
-          <label class="opt">
-            <input type="checkbox" name="addon" value="exclusive">
-            <span class="opt__body"><b>Category exclusivity, 90 days</b> I won't shoot a competing brand<em>+$300</em></span>
           </label>
         </fieldset>
 
@@ -187,17 +164,16 @@
             <b id="c-total">$405</b>
           </div>
           <p class="calc__per" id="c-per">$135 per video</p>
-          <button class="btn btn--fill btn--block" type="button" id="c-send">Send this brief</button>
+          <button class="btn btn--block" type="button" id="c-send">Send this brief</button>
           <p class="calc__fine">An estimate, not an invoice. Everything is confirmed in writing before any product ships.</p>
         </div>
       </aside>
     </div>
 
-    <p class="fineprint">
-      Rates assume the product is sent to me and is mine to keep, with shipping on you. Usage
-      periods start from the day files are delivered. Anything unusual, like a specific location,
-      a second person on camera, or a hard deadline tied to a launch, gets quoted on top, and
-      you'll always have the number before you commit.
+    <p class="fineprint fineprint--light">
+      Rates assume the product is sent to me and is mine to keep, with shipping on you. Anything
+      unusual, like a specific location, a second person on camera, or a hard deadline tied to a
+      launch, gets quoted on top, and you'll always have the number before you commit.
     </p>
   </div>
 </section>
@@ -213,7 +189,7 @@
       <div class="step">
         <div class="step__n">1</div>
         <h3>We agree the scope</h3>
-        <p>Videos, raw or edited, where it will run, and the rate. In writing, before anything ships.</p>
+        <p>Videos, raw or edited, and the rate. In writing, before anything ships.</p>
       </div>
       <div class="step">
         <div class="step__n">2</div>
@@ -234,10 +210,10 @@
   </div>
 </section>
 
-<section class="sec sec--dark" id="contact">
-  <div class="wrap contact">
+<section class="sec sec--cream" id="contact">
+  <div class="wrap contact contact--light">
     <div class="contact__aside rv">
-      <p class="eyebrow eyebrow--dark">Let's talk</p>
+      <p class="eyebrow">Let's talk</p>
       <h2>Tell me what you're launching next</h2>
       <p>Fill this out and it lands straight in my inbox. I'll come back with concepts and a firm number.</p>
       <ul class="contact__list">
@@ -282,7 +258,7 @@
           </div>
           <div class="field field--full">
             <label for="f-msg">What are you launching? <span>*</span></label>
-            <textarea id="f-msg" name="message" required placeholder="The product, who it's for, where the videos will run, and roughly when you need them."></textarea>
+            <textarea id="f-msg" name="message" required placeholder="The product, who it's for, and roughly when you need the files."></textarea>
           </div>
         </div>
 
@@ -328,6 +304,6 @@
   </div>
 </footer>
 
-<script src="/js/site.js?v=3" defer></script>
+<script src="/js/site.js?v=4" defer></script>
 </body>
 </html>
